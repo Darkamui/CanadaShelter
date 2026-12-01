@@ -39,7 +39,7 @@ services:
 
   # One-shot: creates the private local bucket. Retries until MinIO accepts connections.
   minio-init:
-    image: cgr.dev/chainguard/minio-client@sha256:b8b144ab34694ecea25aa352c4be9de4c26ee2a02701521dce02ee5593c57338
+    image: cgr.dev/chainguard/minio-client@sha256:955cfc89a3fb595fa4424fbcbc667a3852a49d445c4ce7c67c0bd4a6ac60530e
     depends_on: [minio]
     environment:
       MC_HOST_local: http://${MINIO_ROOT_USER:-shelter}:${MINIO_ROOT_PASSWORD:-shelter_minio_dev}@minio:9000
